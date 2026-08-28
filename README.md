@@ -12,19 +12,26 @@ This repository collects the technical reports and documentation for my robotics
 |---|---|
 | [medidor-flujo-maiz](./medidor-flujo-maiz) | Design and construction of a low-cost automatic corn grain flow meter (thesis project, in progress). |
 | [futbotmx](./futbotmx) | Chassis design and 4-wheel PID drivetrain control for an autonomous soccer robot (FutbotMx competition). |
-| [brazo-robotico-6dof](./brazo-robotico-6dof) | 6-DOF robotic arm: pick-and-place kinematics (completed) plus a YOLOv8 vision-guided harvesting extension for cucumber detection (in progress). |
+| [brazo-robotico-6dof](./brazo-robotico-6dof) | 6-DOF robotic arm: pick-and-place kinematics (completed) plus a YOLOv8 vision-guided harvesting extension for cucumber detection (vision subsystem completed, robot integration in progress). |
 | [robot-animatronico-rtos](./robot-animatronico-rtos) | Animatronic robot with motion routines programmed on a real-time operating system (RTOS). |
 | [pendulo-invertido-FT](./pendulo-invertido-FT) | Two-wheeled self-balancing cart controlled with pole-placement modern control theory. |
-| [esfera-holografica](./esfera-holografica) | High-speed spinning sphere that generates color patterns via persistence of vision, driven by a PIC microcontroller. |
-| [Cubo-led](./Cubo-led) | 4×4×4 LED cube with multiplexed shapes and animated light routines, controlled by a PIC microcontroller. |
-| [pingpong-bluetooth](./pingpong-bluetooth) | Two-player game using Bluetooth communication between two PIC microcontrollers and OLED displays. |
 
 Each folder contains the project's technical report and, where available, source code and images.
+
+## Fundamentals
+
+Earlier embedded-systems projects from coursework, built on PIC microcontrollers:
+
+| Project | Description |
+|---|---|
+| [esfera-holografica](./esfera-holografica) | High-speed spinning sphere that generates color patterns via persistence of vision. |
+| [Cubo-led](./Cubo-led) | 4×4×4 LED cube with multiplexed shapes and animated light routines. |
+| [pingpong-bluetooth](./pingpong-bluetooth) | Two-player game using Bluetooth communication between two PIC microcontrollers and OLED displays. |
 
 ## Skills
 
 **Programming:** Python, Assembly, MATLAB/Simulink
-**Computer Vision:** OpenCV
+**Computer Vision:** OpenCV, YOLOv8
 **CAD:** SolidWorks
 **Microcontrollers & Hardware:** Teensy 4.1, Raspberry Pi 5, Arduino, ESP32, PIC16, PIC18
 **Control:** PID, LQR, pole placement, time/frequency-domain system analysis
