@@ -26,6 +26,10 @@ Este primer prototipo es la base electrónica/mecánica sobre la cual se
 integrarán, en una siguiente etapa, sensores ambientales y cámaras: hoy no
 tiene sensores ni cámaras, y el robot es estático (sin locomoción).
 
+## Código
+
+📂 [`firmware/coderutinesbluetooth.ino`](./firmware/coderutinesbluetooth.ino) — firmware completo: tareas FreeRTOS, servidor BLE y máquina de estados de las rutinas.
+
 ## Stack técnico
 
 ESP32 · FreeRTOS · Bluetooth Low Energy · PCA9685 (PWM/I2C) · 6 servomotores ·
