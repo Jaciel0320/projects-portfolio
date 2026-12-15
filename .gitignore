@@ -1,0 +1,10 @@
+# Confidencial (CIMMYT): no subir
+medidor-flujo-maiz/
+
+# Copias comprimidas que ya estan descomprimidas en futbotmx/cad y futbotmx/stl
+*.zip
+
+# Archivos temporales de SolidWorks y Proteus
+~$*
+*.workspace
+Project Backups/

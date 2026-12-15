@@ -10,11 +10,11 @@ This repository collects the technical reports and documentation for my robotics
 
 | Project | Description |
 |---|---|
-| [medidor-flujo-maiz](./medidor-flujo-maiz) | Design and construction of a low-cost automatic corn grain flow meter (thesis project, in progress). |
 | [futbotmx](./futbotmx) | Chassis design and 4-wheel PID drivetrain control for an autonomous soccer robot (FutbotMx competition). |
 | [brazo-robotico-6dof](./brazo-robotico-6dof) | 6-DOF robotic arm: pick-and-place kinematics (completed) plus a YOLOv8 vision-guided harvesting extension for cucumber detection (vision subsystem completed, robot integration in progress). |
 | [robot-animatronico-rtos](./robot-animatronico-rtos) | Animatronic robot with motion routines programmed on a real-time operating system (RTOS). |
 | [pendulo-invertido-FT](./pendulo-invertido-FT) | Two-wheeled self-balancing cart controlled with pole-placement modern control theory. |
+| [camara-germinacion](./camara-germinacion) | Low-cost automated germination chamber on ESP32: PI substrate-temperature control with a day/night thermoperiod and RH hysteresis control. Radish germination 88 % vs. 64 % in the control (Fisher's exact test, p = 0.02). |
 
 Each folder contains the project's technical report and, where available, source code and images.
 
@@ -34,4 +34,4 @@ Earlier embedded-systems projects from coursework, built on PIC microcontrollers
 **Computer Vision:** OpenCV, YOLOv8
 **CAD:** SolidWorks
 **Microcontrollers & Hardware:** Teensy 4.1, Raspberry Pi 5, Arduino, ESP32, PIC16, PIC18
-**Control:** PID, LQR, pole placement, time/frequency-domain system analysis
+**Control:** PID, LQR, pole placement, on/off hysteresis control, time/frequency-domain system analysis, psychrometrics
