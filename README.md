@@ -15,6 +15,7 @@ This repository collects the technical reports and documentation for my robotics
 | [robot-animatronico-rtos](./robot-animatronico-rtos) | Animatronic robot with motion routines programmed on a real-time operating system (RTOS). |
 | [pendulo-invertido-FT](./pendulo-invertido-FT) | Two-wheeled self-balancing cart controlled with pole-placement modern control theory. |
 | [camara-germinacion](./camara-germinacion) | Low-cost automated germination chamber on ESP32: PI substrate-temperature control with a day/night thermoperiod and RH hysteresis control. Radish germination 88 % vs. 64 % in the control (Fisher's exact test, p = 0.02). |
+| [psicrometro-digital](./psicrometro-digital) | Aspirated digital psychrometer on ESP32 with four matched type-J thermocouples: quantifies air-temperature error from solar radiation in three simultaneous scenarios (exposed, passive shield, aspirated). Exposed sensor: +3.8 °C daytime bias, up to 11 °C. |
 
 Each folder contains the project's technical report and, where available, source code and images.
 
